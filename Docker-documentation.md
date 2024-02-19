@@ -16,7 +16,7 @@
 # Dockerfile
 ## Edit the Dockerfile and specify the requirements
 **specify the node version**
-### `FROM node`
+`FROM node`
 ## Set the working directory
 `WORKDIR /app`
 ## Copy package json and lock json to the image
