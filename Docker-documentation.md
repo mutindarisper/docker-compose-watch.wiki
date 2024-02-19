@@ -142,10 +142,10 @@
 
 
 ##  to expose the host to Vite, navigate to package,json, add ' --host' to dev
-`"scripts": {
+` "scripts": {
     "dev": "vite --host",
 
-  },`
+  }, `
 
 
 
