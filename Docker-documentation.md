@@ -38,8 +38,7 @@
 `services:`
   
   `web:`
-
-    ##  in this case, we specify that the web depends on the api service
+ ## Specify that the web depends on the api service
   
    ` depends_on: `
       `- api`
