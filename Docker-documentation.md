@@ -45,15 +45,15 @@
 
       - api`
 
- ##  specify the build context for the web service
- ##  this is the directory where the Dockerfile for the web service is located
+
+ ##  Specify the build context for the web service. This is the directory where the Dockerfile for the web service is located
     `build: ./frontend`
 
-    ##  specify the ports to expose for the web service
-    ##  the first number is the port on the host machine
-    ##  the second number is the port inside the container
-   ` ports:`
-      `- 5173:5173`
+ ##  specify the ports to expose for the web service. The first number is the port on the host machine .The second number is the port inside the container
+
+   ` ports:
+
+      - 5173:5173`
 
 
     ##  specify the environment variables for the web service
