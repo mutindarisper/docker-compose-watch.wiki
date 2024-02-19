@@ -38,9 +38,9 @@
 `services:`
   
   `web:`
-    ##  we use depends_on to specify that service depends on another service
+
     ##  in this case, we specify that the web depends on the api service
-    ##  this means that the api service will be started before the web service
+  
    ` depends_on: `
       `- api`
 
