@@ -41,10 +41,12 @@
  ## Specify that the web depends on the api service
   
    ` depends_on: `
+
+
       `- api`
 
-    ##  specify the build context for the web service
-    ##  this is the directory where the Dockerfile for the web service is located
+ ##  specify the build context for the web service
+ ##  this is the directory where the Dockerfile for the web service is located
     `build: ./frontend`
 
     ##  specify the ports to expose for the web service
