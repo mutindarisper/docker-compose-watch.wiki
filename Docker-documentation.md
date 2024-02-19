@@ -40,10 +40,10 @@
   `web:`
  ## Specify that the web depends on the api service
   
-   ` depends_on: `
+   ` depends_on: 
 
 
-      `- api`
+      - api`
 
  ##  specify the build context for the web service
  ##  this is the directory where the Dockerfile for the web service is located
