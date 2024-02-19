@@ -151,7 +151,7 @@
 ## Run the docker container
 `docker compose up`
 
-## Application is running. Try make some changes to see if it updates realtime. if not run
+## Application is running. Try make some changes to see if it updates real-time. If not run
 `docker compose watch`
 
 
